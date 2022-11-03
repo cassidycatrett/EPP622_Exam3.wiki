@@ -12,7 +12,7 @@ Side note: anywhere `ccatrett` is stated, this can be substituted with your user
 
 [[Step 1: Set Up]]
 
-[[Step2: Read Mapping]]
+[[Step 2: Read Mapping]]
 
 [[Step 3: Finding Structural Variants]]
 
