@@ -1,4 +1,4 @@
-# Loading in our Reads
+# Loading in Reads
 
 Now that I have my test directory, I need to create a soft link for our read files. To do this, I am going to create a `reads` directory
 ```
