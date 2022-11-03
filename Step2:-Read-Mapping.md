@@ -38,6 +38,7 @@ Definition of each argument used
 > * input reference genome, which ends in .fasta for my reference 
 > * my input sequence that I am trying to analyze.
 
+My output here should be a .sam file that I will come back to shortly.
 
 ## Oxford Nanopore Reads
 Now that I have mapped my PacBio reads, I want to do the same thing for my Oxford Nanopore reads. Like I did for PacBio, I want to navigate back to `/pickett_shared/teaching/EPP622_Fall2022/analysis_test3/ccatrett` and make a directory for my Nanopore mapping. 
@@ -65,7 +66,8 @@ Once these files are in my directory, I am going to run my `minimap2` analysis.
     microcitrus_australasica_nanopore.4.fastq 
 ```
 
-The arguments used here are the same as the ones for my PacBio minimap2 analysis. 
+The arguments used here are the same as the ones for my PacBio minimap2 analysis. My output here should be a .sam file that I will come back to shortly.
+
 
 
 
