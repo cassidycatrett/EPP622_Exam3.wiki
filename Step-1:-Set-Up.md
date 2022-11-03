@@ -37,6 +37,7 @@ samtools faidx Maustralasica_genome.4.fasta
 ```
 
 Now that this is indexed, I am done with it for now. Now, I want navigate back to my home directory to download conda and get it installed if I don't already have it. Here's how to do that.
+
 ```
 cd #putting nothing after cd will navigate me to my home directory
 
