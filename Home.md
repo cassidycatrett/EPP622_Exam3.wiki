@@ -15,3 +15,5 @@ Side note: anywhere `ccatrett` is stated, this can be substituted with your user
 [[Step2: Read Mapping]]
 
 [[Step 3: Finding Structural Variants]]
+
+[[Step 4: IGV]]
