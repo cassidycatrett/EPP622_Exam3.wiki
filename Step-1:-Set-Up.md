@@ -26,7 +26,7 @@ ln -s /pickett_shared/teaching/EPP622_Fall2022/raw_data/citrus_test2/Maustralasi
 ```
 
 Now that I have my reference genome where I need it, I'm going to go ahead and index it with `samtools`.
-``
+```
 /pickett_shared/software/gatk-4.2.6.1/gatk CreateSequenceDictionary -R Maustralasica_genome.4.fasta
 
 #Load samtools
